@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 61
+Words: 13
+Unique words: 10
+Sentences: 1
+Lines: 1
+Average word length: 3.69
+Longest word: three
+Top 5 words:
+  one: 3
+  two: 2
+  eight: 1
+  five: 1
+  four: 1
+Palindromes: []

@@ -1,0 +1,13 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 26
+Words: 6
+Unique words: 3
+Sentences: 1
+Lines: 1
+Average word length: 3.17
+Longest word: bird
+Top 5 words:
+  dog: 3
+  cat: 2
+  bird: 1
+Palindromes: []

@@ -1,0 +1,10 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 24
+Words: 0
+Unique words: 0
+Sentences: 0
+Lines: 1
+Average word length: 0.00
+Longest word: 
+Top 5 words:
+Palindromes: []

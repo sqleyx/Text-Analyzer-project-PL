@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 42
+Words: 8
+Unique words: 7
+Sentences: 1
+Lines: 1
+Average word length: 3.88
+Longest word: floors
+Top 5 words:
+  101: 2
+  7: 1
+  beds: 1
+  floors: 1
+  known: 1
+Palindromes: []

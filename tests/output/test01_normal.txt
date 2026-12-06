@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 49
+Words: 9
+Unique words: 8
+Sentences: 3
+Lines: 1
+Average word length: 4.11
+Longest word: simple
+Top 5 words:
+  hello: 2
+  a: 1
+  again: 1
+  is: 1
+  simple: 1
+Palindromes: []

@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 42
+Words: 7
+Unique words: 5
+Sentences: 3
+Lines: 1
+Average word length: 4.29
+Longest word: привет
+Top 5 words:
+  мир: 2
+  привет: 2
+  снова: 1
+  тест: 1
+  это: 1
+Palindromes: []

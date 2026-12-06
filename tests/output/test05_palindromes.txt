@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters: 55
+Words: 10
+Unique words: 10
+Sentences: 3
+Lines: 1
+Average word length: 4.00
+Longest word: racecar
+Top 5 words:
+  a: 1
+  civic: 1
+  duty: 1
+  level: 1
+  madam: 1
+Palindromes: [civic, level, madam, noon, racecar, sees, wow]
