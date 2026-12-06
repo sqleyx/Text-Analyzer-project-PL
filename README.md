@@ -86,3 +86,6 @@ Flow: `file → readFile → getWords → counting functions → printReport →
 Here n is the number of words, k the number of unique words, L the word length and m the number of palindromes.
 
 Data structures used: `List` (words), `HashMap` (frequencies), `TreeSet` (palindromes).
+
+## Presentation
+https://canva.link/8qm0spidqrekmzw
